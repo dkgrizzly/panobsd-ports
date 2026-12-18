@@ -3,5 +3,5 @@ Version: 20091116
 Description: Conway's Game of Life simulator in ncurses.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: MIT
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 198315

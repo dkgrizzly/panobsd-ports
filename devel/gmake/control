@@ -3,5 +3,5 @@ Version: 4.1
 Description: GNU make program
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: GPLv3+
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 922098

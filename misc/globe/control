@@ -3,5 +3,5 @@ Version: 20140814
 Description: Show an ASCII graphic of the currently-lighted face of the Earth.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: BSD
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 67157

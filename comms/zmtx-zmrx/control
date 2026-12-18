@@ -3,5 +3,5 @@ Version: 1.02
 Description: ZMODEM send/receive programs
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: Non-commercial use only
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 153627

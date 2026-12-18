@@ -1,37 +1,43 @@
-LiteBSD Ports
+PanoBSD Ports
 =============
-The LiteBSD ports tree is a collection of software that acts as a
-third-party repository. It functions just like the ports tree does
-on the big BSDs: it creates packages that can then be installed by
-the LiteBSD `opkg(1)` tool.
+The PanoBSD ports tree is a collection of third-party software cross-compiled for
+PanoBSD (`riscv32`, RV32IMAC_Zba_Zbb_Zbs `ilp32` static ELF) and packaged into
+`opkg(1)` `.ar` archives.
 
 Usage
 -----
-On the machine you use to build LiteBSD:
+First build the PanoBSD userland sysroot and host `bmake` in `panobsd`:
 ```
-$ cd $BSDSRC
-$ git clone https://github.com/ibara/LiteBSD-Ports.git ports
+$ make -C ../panobsd -f Makefile.pano bmake userland-full
 ```
-Then `cd` into the directory containing the software you want to
-install.
 
-To create a package that you will later install with the
-`opkg(1)` utility on a running LiteBSD machine:
+To build a single port package:
 ```
-$ bmake package
+$ ../panobsd/build/bmake -C textproc/dos2unix \
+    -m /path/to/panobsd/share/mk-riscv \
+    BSDSRC=/path/to/panobsd PORTSDIR=$(pwd) package
 ```
-The package will be in `${.CURDIR}/work/`.
+
+To cross-build all ports and generate the `opkg` repository index (`packages/Packages`
+and `packages/Packages.gz`):
+```
+$ python3 scripts/build_all.py --bsdsrc ../panobsd
+```
+
+The resulting `*_riscv32.ar` packages and index files are written to `packages/`.
+On PanoBSD, install packages locally or from an HTTP mirror with:
+```
+# opkg install <package>_riscv32.ar
+```
+
+Build Status
+------------
+Cross-builds **86/90** ports for PanoBSD `riscv32` (`4` ports are currently excluded: `devel/gmake`, `lang/lcc`, `sysutils/file`, `www/links`).
 
 License
 -------
 All included software carries its own license. Please see each
 individual port for its license terms.
 
-As far as anything in the LiteBSD ports tree infrastructure can
-be considered copyrightable, it is hereby released by the author
-into the public domain. In the event that public domain is
-unacceptable, it is released under the terms of the MIT License
-with the following header:
-
-`Copyright (c) 2015-2016 Brian Callahan <bcallah@devio.us>`
-
+Infrastructure scripts and templates in this repository follow the original
+LiteBSD Ports public domain / MIT terms (`Copyright (c) 2015-2016 Brian Callahan <bcallah@devio.us>`).

@@ -3,5 +3,5 @@ Version: 6
 Description: Console ICB client.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: ISC
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 103372

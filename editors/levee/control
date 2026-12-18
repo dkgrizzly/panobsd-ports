@@ -3,5 +3,5 @@ Version: 3.5b
 Description: Small multi-platform vi clone.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: BSD
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 198671

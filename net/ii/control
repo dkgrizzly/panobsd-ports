@@ -3,5 +3,5 @@ Version: 1.7
 Description: Minimalist FIFO and filesystem-based IRC client
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: MIT
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 152106

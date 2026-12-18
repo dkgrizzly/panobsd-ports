@@ -3,5 +3,5 @@ Version: 481
 Description: Feature enhanced clone of the more(1) pager.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: BSD
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 346203

@@ -3,5 +3,5 @@ Version: 1.2.1
 Description: Console solitaire suite.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: GPLv2
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 346601

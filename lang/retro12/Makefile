@@ -2,6 +2,7 @@
 V= 2018.1
 PORT= retro12
 PROG= ${PORT}
+NOMAN=
 SRCS= retro12.c
 
 CFLAGS+= -ffunction-sections -fdata-sections

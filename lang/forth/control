@@ -3,5 +3,5 @@ Version: 1.4
 Description: Portable Forth interpreter by Serge.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: BSD
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 112036

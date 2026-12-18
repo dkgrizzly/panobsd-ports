@@ -3,5 +3,5 @@ Version: 20160704
 Description: Internet daemon that returns human readable date and time.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: ISC
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 135670

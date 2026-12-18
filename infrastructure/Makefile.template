@@ -1,4 +1,4 @@
-# LiteBSD Ports Makefile.template
+# PanoBSD Ports Makefile.template
 V=	1.0		# Must have a value!
 PORT=	myprogram	# Must have a value!
 PROG=	${PORT}		# Set this for automagic build/install

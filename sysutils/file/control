@@ -3,5 +3,5 @@ Version: 5.25
 Description: The venerable Unix file(1) command.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: BSD
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 4435809

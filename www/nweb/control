@@ -3,5 +3,5 @@ Version: 23
 Description: Tiny static page only web server.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: Uncopyrightable, free to use for any purpose
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 65820

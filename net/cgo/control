@@ -3,5 +3,5 @@ Version: 0.4.1
 Description: Terminal gopher client.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: ISC
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 114688

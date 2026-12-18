@@ -60,7 +60,7 @@ blocktags: mktags
 	./mktags > blocktags
 
 mktags:
-	cc -o mktags mktags.c
+	cc -Wno-implicit-int -Wno-implicit-function-declaration -o mktags mktags.c
 
 # example programs
 theme:  theme.o $(MKDLIB) mkdio.h

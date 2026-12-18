@@ -7,6 +7,6 @@ SRCS= command.c data.c display.c gap.c key.c search.c buffer.c replace.c window.
 
 CFLAGS+= -ffunction-sections -fdata-sections
 LDFLAGS+= -Wl,--gc-sections -s
-LDADD+= -lcurses -ltermcap
+LDADD+= -lncurses
 
 .include <bsd.port.mk>

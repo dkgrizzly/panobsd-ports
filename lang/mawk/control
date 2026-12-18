@@ -3,5 +3,5 @@ Version: 1.3.4
 Description: Fast interpreter for the AWK programming language.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: GPLv2 only
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 220924

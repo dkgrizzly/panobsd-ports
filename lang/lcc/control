@@ -3,5 +3,5 @@ Version: 4.2
 Description: Portable retargetable ANSI C compiler.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: Non-commercial use
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 1540365

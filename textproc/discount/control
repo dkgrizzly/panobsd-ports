@@ -3,5 +3,5 @@ Version: 2.2.0
 Description: Implementation of markdown in C.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: BSD
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 742121

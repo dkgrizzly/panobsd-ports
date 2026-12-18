@@ -3,5 +3,5 @@ Version: 20150730
 Description: Tiny scheme-like lisp interpreter.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: ISC
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 95025

@@ -2,5 +2,5 @@ Package: linpack
 Version: 19960914
 Description: Improved version of the LINPACK benchmark program written in C.
 Maintainer: Brian Callahan <bcallah@devio.us>
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 69884

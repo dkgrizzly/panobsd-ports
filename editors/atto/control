@@ -3,5 +3,5 @@ Version: 1.6
 Description: The smallest functional Emacs in less than 2000 lines of C.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: Public Domain
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 198372

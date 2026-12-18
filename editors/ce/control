@@ -3,5 +3,5 @@ Version: 3.6
 Description: MicroEMACS clone.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: Not to be sold
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 238221

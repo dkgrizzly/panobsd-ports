@@ -3,5 +3,5 @@ Version: 1.23
 Description: Small HTTP server for low and medium traffic sites.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: BSD
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 287246

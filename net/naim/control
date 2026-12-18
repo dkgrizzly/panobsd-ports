@@ -3,5 +3,5 @@ Version: 0.11.8.3.2
 Description: Console AIM, ICQ, IRC, and Lily client.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: GPLv2
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 2338882

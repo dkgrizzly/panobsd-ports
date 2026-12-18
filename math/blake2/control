@@ -3,5 +3,5 @@ Version: 20160220
 Description: Fast and secure hash function checksum program.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: CC0
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 117796

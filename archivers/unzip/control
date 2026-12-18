@@ -3,5 +3,5 @@ Version: 1.22
 Description: Minimal unzip program from NetBSD and FreeBSD.
 Maintainer: Brian Callahan <bcallah@devio.us>
 License: BSD
-Architecture: mipsel
+Architecture: riscv32
 Installed-Size: 145264
